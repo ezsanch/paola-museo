@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #000;
+  color: #fff;
+}
+
+header {
+  background-color: #111;
+  padding: 15px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  color: #ffd700; 
+}
+
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+.hero {
+  background: url('https://www.nybrobildelar.se/bond_cessna_aston_007jb.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 200px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  color: #ffd700;
+  font-size: 2em;
+}
+nav{
+    display: flex;
+    justify-content: center;;
+}
